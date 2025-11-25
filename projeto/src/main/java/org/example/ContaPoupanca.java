@@ -7,8 +7,8 @@ public class ContaPoupanca extends Conta{
     }
 
     public void renderJuros() {
-        double rendimento = getSaldo() * 0.1;
-        this.depositar(rendimento);
+        double rendimento = getSaldo() * 0.01;
+        this.depositar(rendimento + this.getSaldo());
 
     }
 }

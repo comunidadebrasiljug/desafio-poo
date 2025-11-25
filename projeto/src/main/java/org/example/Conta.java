@@ -32,19 +32,16 @@ public class Conta {
         return saldo;
     }
 
-    public double setSaldo(double saldo) {
+    public void setSaldo(double saldo) {
         this.saldo = saldo;
-        return saldo;
     }
 
     public void sacar(double valor) {
         saldo -= valor;
-        setSaldo(saldo);
     }
 
     public void depositar(double valor){
         saldo += valor;
-        setSaldo(saldo);
     }
 
     public void verSaldo() {
